@@ -21,20 +21,3 @@ The dataset includes salespersons, products (Rouge, Eye Primer, Highlighter, Fou
 4. Dashboard – added slicers for filtering by product & salesperson.
 5. Insights – identified top regions and products.
 
-## 🔍 Key Insights
-- Qatar had very high sales in **Face Primer ($17,408 by Dharam Singh)**.
-- India dominated in **Contour Powder ($20,000 by Gajender Singh Goldy)**.
-- Singapore showed balanced sales across multiple products.
-- Rouge and Eye Primer are consistently strong across countries.
-
-## 📸 Dashboard Preview
-![Dashboard](images/dashboard.png)
-
-## 🚀 How to Use
-- Download the Excel file from `/excel/pivot_dashboard.xlsx`.
-- Open in Microsoft Excel.
-- Use slicers to filter by country, product, or salesperson.
-
-## 📈 Future Work
-- Automate analysis with Python (Pandas + Matplotlib).
-- Add Power BI dashboard for interactive reporting.
